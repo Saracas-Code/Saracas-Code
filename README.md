@@ -9,13 +9,6 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/AI%20%2F%20NLP-bc8cff?style=flat-square" alt="AI / NLP" />
-  <img src="https://img.shields.io/badge/Web%20Design-58a6ff?style=flat-square" alt="Web Design" />
-  <img src="https://img.shields.io/badge/Full--Stack-3fb950?style=flat-square" alt="Full-Stack" />
-  <img src="https://img.shields.io/badge/Cloud%20%7C%20Azure-ffa64d?style=flat-square" alt="Cloud / Azure" />
-</p>
-
-<p align="center">
   <a href="https://www.linkedin.com/in/sara-castro-lopez/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:saracas04@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://www.instagram.com/saracaas_"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
@@ -74,6 +67,13 @@ Software Engineer specialized in bridging the gap between **full-stack developme
       <img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Azure" />
       <img src="https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white" alt="Databricks" />
       <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Observability</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white" alt="Grafana" />
+      <img src="https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white" alt="Prometheus" />
     </td>
   </tr>
 </table>
