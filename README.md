@@ -31,7 +31,7 @@ Software Engineer specialized in bridging the gap between **full-stack developme
 |:--:|:--|:--|
 | 🟢 | **Technical Product Engineer** · Inditex<br /><sub>Sep 2026 – Present</sub> | Collaborating on a range of projects supporting the retail sector |
 | 🟣 | **Organizer** · GDG Santiago de Compostela<br /><sub>Present</sub> | Tech events |
-| ⚪ | **AI Engineering Intern** · FDS, a DXC Technology<br /><sub>Previously</sub> | Household energy consumption forecasting with ML models on public API data, plus a multi-agent system for natural-language queries<br /><sub>Azure · Databricks · GenAI</sub> |
+| ⚪ | **AI Engineering Intern** · FDS, a DXC Technology<br /><sub>Previously</sub> | Household energy consumption forecasting with ML models on public API data, plus a multi-agent system for natural-language queries |
 | ⚪ | **Researcher** · CiTIUS-USC<br /><sub>Previously</sub> | Early Alzheimer's detection with multilingual NLP |
 
 ---
