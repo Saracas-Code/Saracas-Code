@@ -9,6 +9,7 @@
 </p>
 
 <p align="center">
+  <a href="https://saracastrolopez.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-24292f?style=for-the-badge" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/sara-castro-lopez/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:saracas04@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://www.instagram.com/saracaas_"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
@@ -22,6 +23,14 @@
 > That's the kind of question that drives me.
 
 Software Engineer specialized in bridging the gap between **full-stack development** and **Applied AI / NLP**.
+
+---
+
+### `// selected projects`
+
+- **Coruña a pedales** · I built a web planner for A Coruña’s bike-share network. It uses live bike and dock availability to compare a bike-share trip with walking the whole way. [Try the planner](https://coruna-a-pedales.vercel.app/)
+- **ConvoCognition** · For my thesis, I compared TF-IDF, E5, and BERT on English and Spanish conversational transcripts and explored how pauses, repetitions, and synthetic training data affected classification of cognitive impairment. [Explore the project in my portfolio](https://saracastrolopez.vercel.app/)
+- **EnergIA** · During my internship at FDS, a DXC Technology company, our three-person team built a pilot that combines forecasts for electricity prices and CO₂ emissions with a multi-agent system to recommend when to run an appliance or charge an EV. [Read about EnergIA](https://www.linkedin.com/feed/update/urn:li:activity:7474744253877780480/)
 
 ---
 
